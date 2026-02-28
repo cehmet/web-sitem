@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply font-sans bg-primary text-slate-100 min-h-screen antialiased;
+    line-height: 1.7;
+  }
+  body::before {
+    content: '';
+    @apply fixed inset-0 pointer-events-none z-0;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(34, 211, 238, 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(167, 139, 250, 0.06), transparent),
+      radial-gradient(ellipse 50% 30% at 0% 80%, rgba(244, 114, 182, 0.05), transparent);
+  }
+  a {
+    @apply text-accent no-underline transition-colors duration-200;
+  }
+  a:hover {
+    @apply text-accent-hover;
+  }
+  ::selection {
+    @apply bg-accent/25 text-slate-100;
+  }
+  code, .mono {
+    @apply font-mono;
+  }
+}
+
+/* Post content prose styles */
+.post-content h2 {
+  @apply text-xl font-bold mt-10 mb-4 text-accent;
+}
+.post-content h3 {
+  @apply text-lg font-semibold mt-7 mb-2;
+}
+.post-content p {
+  @apply mb-4;
+}
+.post-content ul {
+  @apply my-4 ml-6 list-disc;
+}
+.post-content li {
+  @apply mb-1;
+}
+.post-content pre {
+  @apply bg-primary-secondary border border-border rounded-xl p-5 my-6 overflow-x-auto;
+}
+.post-content code {
+  @apply text-sm text-accent;
+}

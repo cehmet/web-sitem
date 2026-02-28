@@ -1,0 +1,32 @@
+export const projects = [
+  {
+    id: 1,
+    title: 'DevBlog',
+    description: 'React ile geliştirilmiş modern bir geliştirici bloğu. Vite, React Router ve temiz mimari ile inşa edildi.',
+    technologies: ['React', 'Vite', 'React Router'],
+    year: '2024',
+    link: '/',
+    github: null,
+    featured: true,
+  },
+  {
+    id: 2,
+    title: 'E-Ticaret Paneli',
+    description: 'Ürün yönetimi, sipariş takibi ve raporlama özelliklerine sahip admin paneli.',
+    technologies: ['React', 'Node.js', 'MongoDB'],
+    year: '2024',
+    link: null,
+    github: 'https://github.com',
+    featured: false,
+  },
+  {
+    id: 3,
+    title: 'Task Tracker',
+    description: 'Ekip projeleri için görev takip uygulaması. Gerçek zamanlı güncellemeler ve kanban görünümü.',
+    technologies: ['React', 'Firebase', 'Tailwind CSS'],
+    year: '2023',
+    link: null,
+    github: null,
+    featured: false,
+  },
+]
